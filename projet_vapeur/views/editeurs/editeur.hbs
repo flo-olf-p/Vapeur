@@ -1,0 +1,10 @@
+<span class="title">Liste des éditeurs disponibles</span>
+<ul class="list">
+  {{#each editeurs}}
+    <li>
+      <a href="/editeurs/{{id}}">{{nom}}</a>
+    </li>
+  {{/each}}
+</ul>
+
+<button onclick="window.location.href='/editeurs/create'">Ajouter un éditeur</button>

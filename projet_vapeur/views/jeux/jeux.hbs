@@ -1,0 +1,10 @@
+<span class="title">Liste des jeux disponibles</span>
+<ul class="list">
+    {{#each jeux}}
+        <li>
+            <a href="/jeux/{{id}}"><i>{{nom}}</i></a>
+        </li>
+    {{/each}}
+</ul>
+
+<button onclick="window.location.href='/jeux/creation'">Ajouter un jeu</button>

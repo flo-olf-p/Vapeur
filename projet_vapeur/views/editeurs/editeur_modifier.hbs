@@ -1,0 +1,17 @@
+<span class="title">Modification de l'éditeur {{editeur.nom}}</span>
+
+<form method="post" action="/editeurs/{{editeur.id}}/modifier">
+<label for="editeur">Quel est le nom de l'éditeur ?</label>
+    <input
+        type="text"
+        name="editeur"
+        list="listeEditeurs"
+        value="{{editeur.nom}}">
+
+    <datalist id="listeEditeurs">
+        {{#each editeurs}}
+            <option value="{{nom}}"></option>
+        {{/each}}
+    </datalist>
+    <button type="submit">Envoyer</button>
+</form>

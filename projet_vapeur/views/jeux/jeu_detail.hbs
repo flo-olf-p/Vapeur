@@ -1,0 +1,19 @@
+<span class="title">Détails du jeu <i>{{nom}}</i></span>
+
+<ul>
+    <li>
+        <span>Description : {{description}}</span>
+    </li>
+    <li>
+        <span>Genre : <a href="/genres/{{id_genre}}">{{genre}}</a></span>
+    <li>
+        <span>Éditeur : <a href="/editeurs/{{id_editeur}}">{{editeur}}</a></span>
+    </li>
+    <li>
+        <span>Date de sortie : {{date_de_sortie}}</span>
+    </li>
+</ul>
+
+<button onclick="window.location.href='/jeux/{{id}}/modifier'">Modifier le jeu</button>
+
+<button onclick="window.location.href='/jeux/{{id}}/supprimer'">Supprimer le jeu</button>

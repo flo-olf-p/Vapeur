@@ -1,0 +1,11 @@
+<span class="title">Liste des jeux ayant comme éditeur : {{nom}}</span>
+
+{{#each jeux}}
+    <li>
+        <a href="/jeux/{{id}}">{{nom}}</a>
+    </li>
+{{/each}}
+
+<button onclick="window.location.href='/editeurs/{{id_editeur}}/modifier'">Modifier l'éditeur</button>
+
+<button onclick="window.location.href='/editeurs/{{id_editeur}}/supprimer'">Supprimer l'éditeur</button>

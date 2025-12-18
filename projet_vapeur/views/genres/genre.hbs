@@ -1,0 +1,9 @@
+<span class="title">Liste des genres de jeux disponibles</span>
+
+<ul class="list">
+    {{#each genres}}
+        <li>
+            <a href="/genres/{{id}}">{{nom}}</a>
+        </li>
+    {{/each}}
+</ul>

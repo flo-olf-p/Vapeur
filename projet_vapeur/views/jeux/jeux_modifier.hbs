@@ -1,0 +1,44 @@
+<span class="title">Modification du jeu <i>{{nom}}</i></span>
+
+<form method="POST" action="/jeux/{{id}}">
+
+    <label for="nom">Nom du jeu :</label>
+    <input type="text"  name="nom" value="{{nom}}">
+
+    <label for="desc">Description :</label>
+    <input type="text" name="desc" value="{{description}}">
+
+    <label for="date">Date de sortie :</label>
+    <input type="date"  name="date" value="{{date_de_sortie}}">
+
+    <label for="genre">Genre du jeu :</label>
+    <select name="genre_id" >
+        {{#each genres}}
+            <option value="{{id}}" {{#if selected}}selected{{/if}}>
+                {{nom}}
+            </option>
+        {{/each}}
+    </select>
+
+    <label for="editeur">Éditeur du jeu :</label>
+    <input
+        type="text"
+        name="editeur"
+        list="listeEditeurs"
+        value="{{editeur}}">
+
+    <datalist id="listeEditeurs">
+        {{#each editeurs}}
+            <option value="{{nom}}"></option>
+        {{/each}}
+    </datalist>
+
+    <label for="avant">Mise en avant ?</label>
+    <input
+        type="checkbox"
+        name="avant"
+        value="1"
+        {{#if mis_avant}}checked{{/if}}>
+
+    <button type="submit">Envoyer</button>
+</form>

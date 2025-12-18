@@ -1,0 +1,339 @@
+/* =========================
+   Thème sombre – Style Steam
+   ========================= */
+   :root {
+    --bg-header: #171d25;
+    --bg-main: #0e141b;
+    --bg-footer: #0b1117;
+    --border-soft: #1f2a36;
+    --text-primary: #c7d5e0;
+    --text-muted: #8f98a0;
+    --accent: #66c0f4;
+    --font-main: "Segoe UI", "Roboto", Arial, sans-serif;
+  }
+  
+  /* ======================
+     Reset léger
+     ====================== */
+  body {
+    margin: 0;
+    background-color: var(--bg-main);
+    font-family: var(--font-main);
+    color: var(--text-primary);
+  }
+  
+  /* ======================
+     Header / Menu
+     ====================== */
+  .menu {
+    background-color: var(--bg-header);
+    border-bottom: 1px solid var(--border-soft);
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .menu ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .menu a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 6px 0;
+    position: relative;
+    transition: color 0.2s ease;
+  }
+  
+  .menu a:hover {
+    color: var(--text-primary);
+  }
+  
+  .menu a.active {
+    color: var(--text-primary);
+    text-decoration: underline;
+  }
+  
+  /* ======================
+     Footer
+     ====================== */
+  footer {
+    background-color: var(--bg-footer);
+    border-top: 1px solid var(--border-soft);
+    padding: 24px 16px;
+    text-align: center;
+  }
+  
+  footer p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    transition: color 0.2s ease;
+  }
+  
+  footer p:hover {
+    color: var(--text-primary);
+  }
+  
+  /* ======================
+     Titres h1 / h2
+     ====================== */
+  h1, h2 {
+    font-family: var(--font-main);
+    font-weight: 600;
+    line-height: 1.3;
+    position: relative;
+  }
+  
+  h1 {
+    font-size: 32px;
+    margin: 24px 0 16px 0;
+  }
+  
+  h2 {
+    font-size: 24px;
+    margin: 20px 0 12px 0;
+  }
+  
+  h1:hover, h2:hover {
+    color: var(--accent);
+    transition: color 0.2s ease;
+  }
+  
+  h2::after {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 2px;
+    background-color: var(--accent);
+    margin-top: 4px;
+  }
+  
+  /* ======================
+     Spans
+     ====================== */
+  span {
+    color: var(--text-primary);
+    font-size: 14px;
+  }
+  
+  span.accent {
+    color: var(--accent);
+    font-weight: 600;
+  }
+  
+  /* ======================
+     Liens
+     ====================== */
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+  }
+  
+  a:hover,
+  a:focus {
+    color: var(--text-primary);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  
+  /* ======================
+     Formulaires
+     ====================== */
+  form {
+    max-width: 500px;
+    margin: 24px auto;
+    padding: 24px;
+    background-color: #0f141b;
+    border: 1px solid var(--border-soft);
+    border-radius: 6px;
+    color: var(--text-primary);
+  }
+  
+  form label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+  
+  form input,
+  form textarea,
+  form select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    background-color: var(--bg-header);
+    border: 1px solid var(--border-soft);
+    border-radius: 4px;
+    color: var(--text-primary);
+    font-size: 14px;
+  }
+  
+  form input:focus,
+  form textarea:focus,
+  form select:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 4px var(--accent);
+  }
+  
+  form ::placeholder {
+    color: var(--text-muted);
+  }
+  
+  form button {
+    background-color: var(--accent);
+    color: var(--bg-footer);
+    border: none;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  form button:hover {
+    background-color: #4aa0d4;
+  }
+  
+  form small {
+    display: block;
+    margin-top: -12px;
+    margin-bottom: 12px;
+    font-size: 12px;
+    color: #f75c5c;
+  }
+  
+  /* ======================
+     Boutons généraux
+     ====================== */
+  button,
+  .btn {
+    background-color: var(--accent);
+    color: var(--bg-footer);
+    border: none;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    font-family: var(--font-main);
+    text-align: center;
+    text-decoration: none;
+  }
+  
+  button:hover,
+  .btn:hover,
+  button:focus,
+  .btn:focus {
+    background-color: #4aa0d4;
+    transform: translateY(-1px);
+  }
+  
+  button:disabled,
+  .btn:disabled {
+    background-color: #3a4a5a;
+    color: var(--text-muted);
+    cursor: not-allowed;
+    transform: none;
+  }
+  
+  .btn-secondary {
+    background-color: var(--bg-header);
+    color: var(--accent);
+    border: 1px solid var(--accent);
+  }
+  
+  .btn-secondary:hover {
+    background-color: #1f2a36;
+    color: var(--text-primary);
+  }
+  
+  /* ======================
+     Liste des éditeurs
+     ====================== */
+  .title {
+    display: block;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 12px;
+  }
+  
+  .list,
+  .editeur-list {
+    list-style: disc inside; /* puces classiques */
+    padding-left: 20px;
+  }
+  
+  .list li,
+  .editeur-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-header);
+    padding: 8px 12px;      /* padding compact */
+    margin-bottom: 8px;
+    border: 1px solid var(--border-soft);
+    border-radius: 4px;
+    color: var(--text-primary);
+    list-style: disc inside;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .list li:hover,
+  .editeur-list li:hover {
+    background-color: #233044;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  }
+  
+  .list li a,
+  .editeur-list li a {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.2s ease;
+  }
+  
+  .list li a:hover,
+  .editeur-list li a:hover {
+    color: var(--accent);
+  }
+  
+  .list li form button,
+  .editeur-list li form button {
+    background-color: #f75c5c;
+    color: var(--bg-footer);
+    border: none;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+  }
+  
+  .list li form button:hover,
+  .editeur-list li form button:hover {
+    background-color: #d94c4c;
+    transform: translateY(-1px);
+  }
+  
+  .editeur-list li::marker {
+    color: var(--accent);
+    font-size: 16px;
+  }
+  

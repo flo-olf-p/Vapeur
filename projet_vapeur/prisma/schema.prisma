@@ -1,0 +1,38 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Jeux {
+  id             Int            @id @default(autoincrement())
+  nom            String
+  description    String
+  date_de_sortie DateTime       @default(now())
+  genre_id       Int
+  genre          Genres_de_jeux @relation(fields: [genre_id], references: [id])
+  editeur_id     Int
+  editeur        Editeurs       @relation(fields: [editeur_id], references: [id], onDelete: Cascade)
+  mise_en_avant  Boolean
+}
+
+model Editeurs {
+  id   Int    @id @default(autoincrement())
+  nom  String
+  jeux Jeux[]
+}
+
+model Genres_de_jeux {
+  id   Int    @id @default(autoincrement())
+  nom  String
+  jeux Jeux[]
+}

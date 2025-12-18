@@ -1,0 +1,27 @@
+<h1>Ajout d'un jeu</h1>
+    
+<form method="post" action="/jeux">
+    <label for="nom">Nom du jeu :</label>
+    <input type="text", name="nom">
+    <label for="desc">Description : </label>
+    <input type="text", name="desc">
+    <label for="date">Date de sortie : </label>
+    <input type="date", name="date">
+    <label for="genre">Genre du jeu :</label>
+    <select name="genre", id="genre">
+    {{#each genres}}
+        <option name="genre">{{nom}}</option>
+    {{/each}}
+    </select>
+    <label for="editeur">Éditeur du jeu :</label>
+<input list="listeEditeurs" name="editeur" id="editeur" />
+
+<datalist id="listeEditeurs">
+    {{#each editeurs}}
+        <option value="{{nom}}"></option>
+    {{/each}}
+</datalist>
+    <label for="avant">Mise en avant ?</label>
+    <input type="checkbox", name="avant">
+    <button type="submit">Envoyer</button>
+</form>
